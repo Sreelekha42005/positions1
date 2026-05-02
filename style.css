@@ -1,0 +1,155 @@
+.container{
+    /*border: 2px solid red;*/
+    height: 450px;
+}
+.child-1{
+    /*border: 2px solid greenyellow;*/
+    height: 220px;
+
+
+
+
+}
+.child-2{
+    /*border: 2px solid greenyellow;*/
+    height: 220px;
+    
+
+}
+.subchild-1{
+    display: inline-block;
+   /* border: 2px solid yellow;*/
+    height: 200px;
+    width: 300px;
+
+
+    position: relative;
+
+}
+
+.subchild-2{
+    display: inline-block;
+   /* border: 2px solid yellow;*/
+    height: 200px;
+    width: 300px;
+    position: relative;
+}
+
+.subchild-3{
+    display: inline-block;
+   /* border: 2px solid yellow;*/
+    height: 200px;
+    width: 300px;
+    position: relative;
+}
+
+.subchild-4{
+    display: inline-block;
+    /*border: 2px solid yellow;*/
+    height: 200px;
+    width: 300px;
+    position: relative;
+}
+
+img{
+    width: 100%;
+}
+h3{
+    background-color: black;
+    color: white;
+    margin: 0px;
+    padding: 10px;
+    position: absolute;
+    top: 0px;
+    
+}
+h3{
+    background-color: black;
+    color: white;
+    margin: 0px;
+    padding: 10px;
+    position: absolute;
+    top: 0px;
+    
+}
+h3{
+    background-color: black;
+    color: white;
+    margin: 0px;
+    padding: 10px;
+    position: absolute;
+    top: 0px;
+    
+}
+h3{
+    background-color: black;
+    color: white;
+    margin: 0px;
+    padding: 10px;
+    position: absolute;
+    top: 0px;
+    
+}
+
+
+.subchild-5 .child-2 {
+    display: inline-block;
+    /*border: 2px solid yellow;*/
+    height: 400px;
+    width: 300px;
+    position: relative;
+}
+
+.subchild-6{
+    display: inline-block;
+    /*border: 2px solid yellow;*/
+    height: 200px;
+    width: 300px;
+    position: relative;
+}
+
+.subchild-7{
+    display: inline-block;
+   /* border: 2px solid yellow;*/
+    height: 200px;
+    width: 300px;
+    position: relative;
+}
+
+.subchild-8{
+    display: inline-block;
+    /*border: 2px solid yellow;*/
+    height: 200px;
+    width: 300px;
+    position: relative;
+}
+h3{
+    background-color: black;
+    color: white;
+    margin: 0px;
+    padding: 10px;
+    position: absolute;
+    top: 0px;
+    
+}
+h3{
+    background-color: black;
+    color: white;
+    margin: 0px;
+    padding: 10px;
+    position: absolute;
+    top: 0px;
+    
+}
+h3{
+    background-color: black;
+    color: white;
+    margin: 0px;
+    padding: 10px;
+    position: absolute;
+    top: 0px;
+    
+}
+
+
+
